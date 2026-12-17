@@ -1,0 +1,18 @@
+tool,domain,authorization,evidence
+Semgrep,SAST,approved local files,rule and redacted path and line candidate
+CodeQL,SAST,approved build and local DB,query and artifact scope
+Gitleaks,secret candidates,approved local source or history,redacted location only
+OSV-Scanner or pip-audit or npm audit,SCA,approved advisory snapshot or network,package and resolved version and advisory date
+Trivy or Grype,SCA-IaC,approved local artifact and preapproved advisory DB,scanner version and affected package
+Syft,SBOM,approved artifact,format and component inventory
+Checkov,IaC,approved local manifests,resource path and rule
+Prowler,cloud,explicit account and read-only access,approved config snapshot and region
+MobSF,mobile,approved APK or IPA and local artifact processing,build version and redacted candidate
+ZAP,web,approved isolated traffic and target,passive alert and validated finding
+Schemathesis,API,approved isolated target and bounded tests,contract and result
+pg_stat_statements,DB,approved read-only snapshot,redacted query fingerprint and aggregate
+Memray or tracemalloc,memory,approved isolated process,profile and workload
+k6 or Locust,performance,explicit isolated load limits,workload and latency errors saturation
+Flutter DevTools,mobile,approved build and device,device OS build frames memory
+LeakCanary,mobile,approved test build,retention evidence
+Xcode Instruments,mobile,approved test build,device and sanitized profile

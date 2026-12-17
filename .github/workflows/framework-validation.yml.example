@@ -1,0 +1,15 @@
+name: Framework validation (offline logic)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      # Before enabling in a real organization, pin this action to an approved immutable SHA.
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/audit.py validate-catalog
+      - run: python3 -m unittest discover -s tests -v

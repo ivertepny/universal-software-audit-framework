@@ -1,0 +1,14 @@
+{
+  "project": "REPLACE_WITH_AUTHORIZED_PROJECT",
+  "commit": "UNRECORDED",
+  "components": [
+    {"id": "inventory-pending", "environment": "local-source", "description": "Replace after discovery"}
+  ],
+  "network_authorized": false,
+  "runtime_authorized": false,
+  "cloud_authorized": false,
+  "load_authorized": false,
+  "approved_targets": [],
+  "limits": {"max_duration_seconds": null, "max_concurrency": null, "max_requests": null},
+  "data_policy": "synthetic only; redact all evidence"
+}

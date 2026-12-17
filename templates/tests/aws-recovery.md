@@ -1,0 +1,3 @@
+# Cloud, reliability and recovery review
+
+Start with read-only IaC and approved snapshots. Map AWS account/region, IAM/role, networks, workloads, DB, buckets, queues, logging, backups, RPO/RTO and owner. No AWS CLI/API query without explicitly approving the account and read-only command scope. Design a separate approved exercise in isolated recovery environment: restore synthetic or approved sanitized backup, check component dependencies and schema/data invariants, record actual time and restore point, compare RPO/RTO, inspect logs and obtain owner signoff. No actual deployment, failover or destructive production test.

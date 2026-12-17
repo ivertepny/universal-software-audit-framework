@@ -1,0 +1,10 @@
+audit-reports/
+audit-runs/
+*.sarif
+*.prof
+*.heapprofile
+*.heapsnapshot
+__pycache__/
+.env
+.env.*
+!.env.example

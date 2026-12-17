@@ -1,0 +1,5 @@
+title = "Universal default secret-detection candidate policy"
+[extend]
+useDefault = true
+# Run only against the authorized code/history. Enable complete redaction in the installed tool.
+# Do not validate detected credentials or publish raw match content.

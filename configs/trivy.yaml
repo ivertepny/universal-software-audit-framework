@@ -1,0 +1,13 @@
+# Verify keys against pinned Trivy version before use.
+scan:
+  scanners:
+    - vuln
+    - misconfig
+    - secret
+db:
+  skip-update: true
+  skip-java-update: true
+misconfiguration:
+  skip-check-update: true
+offline-scan: true
+format: json

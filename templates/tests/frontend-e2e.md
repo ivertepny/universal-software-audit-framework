@@ -1,0 +1,3 @@
+# React / Next.js browser E2E template
+
+Use local/staging fixture with isolated synthetic tenants and separate browser contexts. Test owner/non-owner access, navigation/prefetch, logout/account switch, stale requests, cache reset, loading/error/empty states, browser back/forward, consent and keyboard accessibility. Verify authenticated cache/CDN headers using approved local environment and no prior account state in DOM, response or client storage. Test repeated submit with fake payment provider and server idempotency. Collect network/DOM evidence with redaction, not full credentials or session data.

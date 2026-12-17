@@ -1,0 +1,2 @@
+# Responsible use and reporting
+Only audit assets with explicit owner authorization. Follow documented rules of engagement and approved safe operations. Do not submit real customer source, secrets, or audit artifacts as public GitHub issues. Report framework defects through an owner-approved private channel; record the issue, version and sanitized evidence. Do not claim vulnerabilities in real systems unless supported by evidence and authorized for disclosure.

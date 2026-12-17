@@ -1,0 +1,3 @@
+# Concurrency and queue test design
+
+Define invariant, transaction boundaries, maximum concurrent calls (small bounded local fixture), accepted state transitions, and error policy. Use barriers/fake clock and deterministic event IDs where possible. Create two concurrent synthetic operations, duplicate delivery, out-of-order fixture event, failed transaction, timeout with unknown result, worker restart and bounded retry. Assert final persisted states, ledger totals, one business effect, rollback/commit ordering, dead-letter and notification behavior. For deadlock handling use controlled local DB, statement/lock timeout and approved test fixture; never lock production data. Record expected conflict/retry results and query/worker evidence. Stop on any unplanned effect.

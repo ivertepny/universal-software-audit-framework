@@ -1,0 +1,7 @@
+exclude_dirs:
+  - .venv
+  - venv
+  - node_modules
+  - build
+  - dist
+# No blanket suppressions. Check ignored directories against inventory.

@@ -1,0 +1,1 @@
+The workflow is an inactive template. Review it, replace the checkout version tag with an approved immutable commit SHA, and rename to .yml only if the repository owner authorizes hosted CI. It runs only the framework catalog validator and self-tests, never an audit of another project.

@@ -1,0 +1,20 @@
+rules:
+  - id: gohard-python-subprocess-shell-candidate
+    languages: [python]
+    message: "Review command construction and whether shell invocation is necessary; candidate only."
+    severity: WARNING
+    pattern-either:
+      - pattern: subprocess.run(..., shell=True, ...)
+      - pattern: subprocess.Popen(..., shell=True, ...)
+  - id: gohard-python-unsafe-deserialization-candidate
+    languages: [python]
+    message: "Review origin and trust of deserialized bytes; candidate only."
+    severity: WARNING
+    pattern-either:
+      - pattern: pickle.loads(...)
+      - pattern: pickle.load(...)
+  - id: gohard-js-html-rendering-candidate
+    languages: [javascript, typescript]
+    message: "Review untrusted input and context-appropriate sanitization; candidate only."
+    severity: WARNING
+    pattern: $ELEMENT.innerHTML = $VALUE

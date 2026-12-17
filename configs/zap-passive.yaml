@@ -1,0 +1,18 @@
+# EXAMPLE ONLY. No spider or active scanner. Use a dedicated approved fixture.
+env:
+  contexts:
+    - name: synthetic-local-only
+      urls:
+        - http://127.0.0.1:8080
+      includePaths:
+        - "http://127[.]0[.]0[.]1:8080/.*"
+  parameters:
+    failOnError: true
+    progressToStdout: true
+jobs:
+  - type: passiveScan-config
+    parameters:
+      scanOnlyInScope: true
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 1
